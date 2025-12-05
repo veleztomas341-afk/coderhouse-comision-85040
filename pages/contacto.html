@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-ar">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,53 +8,65 @@
 </head>
 <body> 
 
-
-    <header>
+<header>
     <img src="../img/multimedia/logo.jpg" alt="logo de Resident Evil">
-    
-
     <h1>RESIDENT EVIL - CONTACTO</h1>
     <p>Contáctanos (si te atreves).</p>
 
+    <nav>
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./trilogia.html">Trilogia</a></li>
+            <li><a href="./personajes.html">Personajes</a></li>
+            <li><a href="./galeria.html">Galería</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
 
-<nav>
-    <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="./trilogia.html">Trilogia</a></li>
-        <li><a href="./personajes.html">Personajes</a></li>
-        <li><a href="./galeria.html">Galeria</a></li>
-        <li><a href="./contacto.html">Contacto</a></li>
-    </ul>
-</nav>
-    
-    <main>
-        <h2>Reporte de Infección (Formulario de Contacto)</h2>
-
+<main>
+    <!-- FORMULARIO -->
+    <section class="contacto-section">
+        <h2>Reporte de Infección</h2>
+        <p>Completa el formulario y cuéntanos sobre cualquier avistamiento del T-Virus.</p>
         <form action="#" method="POST" class="contact-form">
-            
-            <label for="nombre">Nombre Completo:</label><br>
-            <input type="text" id="nombre" name="nombre" required><br><br>
-            
-            <label for="email">Correo Electrónico:</label><br>
-            <input type="email" id="email" name="email" required><br><br>
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
 
-            <label for="asunto">Asunto del Reporte:</label><br>
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="asunto">Asunto del Reporte:</label>
             <select id="asunto" name="asunto">
                 <option value="consulta">Consulta General</option>
                 <option value="error">Reportar Error en el Sitio</option>
                 <option value="t-virus">Avistamiento de T-Virus</option>
-            </select><br><br>
-            
-            <label for="mensaje">Mensaje (Detalles del Incidente):</label><br>
-            <textarea id="mensaje" name="mensaje" rows="6" required></textarea><br><br>
-            
-            <button type="submit">Enviar Reporte</button>
+            </select>
+
+            <label for="mensaje">Mensaje (Detalles del Incidente):</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar Reporte</button>
         </form>
-    </main>
+    </section>
 
-    
+    <!-- MAPA -->
+    <section class="mapa-section">
+        <h2>Ubicación Terrorífica</h2>
+        <p>Encuentra la guarida del T-Virus… si te atreves.</p>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019725487382!2d-122.41941508468108!3d37.77492977975964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064efb8cd01%3A0xa5a0f4b7c7b3c31b!2sMansión+Spencer!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+</main>
 
-    <footer>
+<footer>
     <h2>Derechos de autor</h2>
     <h2>Creado por Tomi</h2>
     <ul>
@@ -75,3 +87,6 @@
         </li>
     </ul>
 </footer>
+</body>
+</html>
+

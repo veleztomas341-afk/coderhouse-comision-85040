@@ -2,6 +2,8 @@
 /* =========================================================
     Archivo principal de SASS
 ========================================================= */
+//sass --watch sass/styles.scss styles/styles.css
+
 
 @use "variables" as *;
 @use "mixins" as *;
