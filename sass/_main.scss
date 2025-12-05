@@ -1,0 +1,19 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+main {
+    padding: 30px;
+    @include flex-center(column, center, center);
+    gap: 30px;
+
+    section {
+        @include section-style($gris-fondo, $gris-claro);
+
+        h2 {
+            color: $rojo;
+            border-bottom: 2px solid $gris-oscuro;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+    }
+}

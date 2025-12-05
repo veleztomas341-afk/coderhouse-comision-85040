@@ -1,0 +1,30 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+nav {
+    background-color: $gris-oscuro;
+    padding: 10px 0;
+
+    ul {
+        list-style: none;
+        @include flex-center(row, center, center);
+        gap: $gap-general;
+        flex-wrap: wrap;
+
+        li a {
+            text-decoration: none;
+            color: $rojo;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 5px 10px;
+            @include transition(color);
+
+            &:hover,
+            &:focus-visible,
+            &:active {
+                color: $rojo-oscuro;
+            }
+        }
+    }
+}
+

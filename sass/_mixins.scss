@@ -1,0 +1,21 @@
+/* =========================================================
+    Mixins globales
+========================================================= */
+
+@use "variables" as *;
+
+@use "variables" as *;
+
+@mixin section-style($bg-color, $text-color, $padding: 20px, $radius: 10px) {
+    background-color: $bg-color;
+    color: $text-color;
+    padding: $padding;
+    border-radius: $radius;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 30px rgba($rojo, 0.6);
+    }
+}

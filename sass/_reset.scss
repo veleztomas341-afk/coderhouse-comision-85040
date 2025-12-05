@@ -1,0 +1,21 @@
+/* =========================================================
+    Reset de estilos
+========================================================= */
+
+@use "variables" as *;
+@use "mixins" as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    text-align: center;
+    background-color: $negro;
+    color: $texto;
+}
+

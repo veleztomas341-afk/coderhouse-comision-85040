@@ -335,68 +335,33 @@ footer ul li a:hover {
 }
 
 /* ----------------------------------------
-    MAIN Y SECCIONES PARA PC (escalonado)
----------------------------------------- */
-main {
-    padding: 30px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px; /* espacio entre secciones */
-}
-
-section {
-    background-color: #111;
-    color: #ddd;
-    padding: 20px;
-    border-radius: 10px;
-    width: 90%;
-    max-width: 1200px;
-    text-align: center;
-    
-    transform: translateY(0);
-    transition: transform 0.3s ease;
-}
-
-/* ----------------------------------------
-    RESPONSIVE PARA TABLET
+    RESPONSIVE TABLET
 ---------------------------------------- */
 @media (max-width: 1024px) {
-    main {
-        gap: 15px; 
-    }
-
-    section {
-        width: 95%;
-        padding: 15px;
-        transform: translateY(0); 
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 10px;
-    }
+    header img { max-width: 120px; }
+    h1 { font-size: 2.5em; }
+    nav ul { flex-direction: column; gap: 10px; }
+    .personajes-grid,
+    .games-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .carousel-track img { width: 200px; height: 120px; }
 }
 
 /* ----------------------------------------
-    RESPONSIVE PARA CELULAR
+    RESPONSIVE CELULAR
 ---------------------------------------- */
-
-
 @media (max-width: 768px) {
-    main {
-        gap: 10px; 
-    }
-
-    section {
-        width: 95%;
-        padding: 10px;
-        transform: translateY(0); 
-    }
-
-    nav ul {
-        flex-direction: column;
-        gap: 8px;
-    }
+    header img { max-width: 100px; }
+    h1 { font-size: 2em; }
+    nav ul { flex-direction: column; gap: 8px; }
+    section { padding: 15px; width: 95%; }
+    .personajes-grid,
+    .games-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+    .personajes-card img,
+    .games-card img { max-height: 180px; }
+    .carousel-track img { width: 150px; height: 100px; }
+    .trailer-btn,
+    .trailer-button { padding: 6px 10px; font-size: 0.9em; }
 }
 
+
+/*# sourceMappingURL=styles.css.map */

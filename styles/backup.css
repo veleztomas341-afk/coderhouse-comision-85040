@@ -1,0 +1,367 @@
+/* ----------------------------------------
+    ESTILOS GENERALES
+---------------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    background-color: #000;
+    color: #ccc;
+    text-align: center;
+}
+
+/* ----------------------------------------
+    HEADER Y NAVEGACIÓN
+---------------------------------------- */
+header {
+    background-color: #111;
+    box-shadow: 0 5px 10px rgba(255,0,0,0.5);
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    max-width: 150px;
+    height: auto;
+    margin: 0 auto 10px auto;
+    filter: drop-shadow(0 0 5px rgba(255,0,0,0.6));
+}
+
+h1 {
+    font-size: 3em;
+    color: #ff0000;
+    text-shadow: 1px 1px 2px #000, 0 0 10px #ff0000;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+p {
+    color: #aaa;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+nav {
+    background-color: #222;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #00ff66;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a:focus-visible,
+nav ul li a:active {
+    color: #ff0000;
+}
+
+/* ----------------------------------------
+    MAIN / SECCIONES
+---------------------------------------- */
+main {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+section {
+    background-color: #111;
+    color: #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(255,0,0,0.6);
+}
+
+h2 {
+    color: #ff0000;
+    border-bottom: 2px solid #444;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* ----------------------------------------
+    GRID TARJETAS
+---------------------------------------- */
+.personajes-grid,
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.personajes-card,
+.games-card {
+    background-color: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.personajes-card:hover,
+.games-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff0000;
+}
+
+.personajes-card img,
+.games-card img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+}
+
+.personajes-card h3,
+.games-card h3 {
+    margin: 10px;
+    font-size: 1.2rem;
+}
+
+.descripcion {
+    padding: 0 10px 10px;
+    font-size: 0.9rem;
+    line-height: 1.3rem;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.personajes-card:hover .descripcion,
+.games-card:hover .descripcion {
+    max-height: 500px;
+    opacity: 1;
+}
+
+/* ----------------------------------------
+    BOTONES TRAILER
+---------------------------------------- */
+.trailer-btn,
+.trailer-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #ff0000;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.trailer-btn:hover,
+.trailer-button:hover {
+    background-color: #cc0000;
+}
+
+.games-card .descripcion-container {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.games-card:hover .descripcion-container {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* ----------------------------------------
+    FOOTER
+---------------------------------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+}
+
+footer h2 {
+    font-size: 1em;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #00ff66;
+    transition: color 0.3s;
+}
+
+footer ul li a:hover {
+    color: #ff0000;
+}
+
+/* ----------------------------------------
+    ICONOS SOCIALES
+---------------------------------------- */
+.social-icon {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 5px #ff0000);
+}
+
+/* ----------------------------------------
+    CAROUSEL / CALECITA
+---------------------------------------- */
+.carousel {
+    overflow: hidden;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #ff0000;
+}
+
+.carousel-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.carousel-track img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ----------------------------------------
+    FORMULARIO DE CONTACTO
+---------------------------------------- */
+.contact-form {
+    background-color: #1a1a1a;
+    color: #ccc;
+    text-align: left;
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border: 1px solid #333;
+}
+
+.contact-form label {
+    display: block;
+    color: #00ff66;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    background-color: #333;
+    color: #fff;
+    width: 100%;
+    border: 1px solid #ff0000;
+    font-size: 1em;
+    padding: 10px;
+}
+
+.contact-form button[type="submit"] {
+    background-color: #cc0000;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    height: 40px;
+    line-height: 40px;
+    transition: background-color 0.3s;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: #ff3333;
+}
+
+/* ----------------------------------------
+    RESPONSIVE TABLET
+---------------------------------------- */
+@media (max-width: 1024px) {
+    header img { max-width: 120px; }
+    h1 { font-size: 2.5em; }
+    nav ul { flex-direction: column; gap: 10px; }
+    .personajes-grid,
+    .games-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .carousel-track img { width: 200px; height: 120px; }
+}
+
+/* ----------------------------------------
+    RESPONSIVE CELULAR
+---------------------------------------- */
+@media (max-width: 768px) {
+    header img { max-width: 100px; }
+    h1 { font-size: 2em; }
+    nav ul { flex-direction: column; gap: 8px; }
+    section { padding: 15px; width: 95%; }
+    .personajes-grid,
+    .games-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+    .personajes-card img,
+    .games-card img { max-height: 180px; }
+    .carousel-track img { width: 150px; height: 100px; }
+    .trailer-btn,
+    .trailer-button { padding: 6px 10px; font-size: 0.9em; }
+}
+
+
+/*# sourceMappingURL=styles.css.map */

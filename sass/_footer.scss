@@ -1,0 +1,31 @@
+/* =========================================================
+        Estilos del pie de página (footer),
+        derechos de autor y enlaces sociales.
+========================================================= */
+
+
+@use "variables" as *;
+@use "mixins" as *;
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: $gris-oscuro;
+
+    h2 { font-size: 1em; color: $gris-claro; margin-bottom: 5px; }
+
+    ul {
+        list-style: none;
+        @include flex-center(row, center, center);
+        gap: $gap-general;
+        flex-wrap: wrap;
+
+        li a {
+            text-decoration: none;
+            color: $rojo;
+            @include transition(color);
+            &:hover { color: $rojo-oscuro; }
+        }
+    }
+}
+

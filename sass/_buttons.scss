@@ -1,0 +1,23 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+%btn-general {
+    display: inline-block;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    @include transition(background-color);
+    cursor: pointer;
+}
+
+.trailer-btn, .trailer-button {
+    @extend %btn-general;
+    background-color: $rojo;
+    color: $blanco;
+
+    &:hover {
+        background-color: $rojo-oscuro;
+    }
+}
+

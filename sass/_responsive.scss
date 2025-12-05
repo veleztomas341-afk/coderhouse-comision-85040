@@ -1,0 +1,29 @@
+
+/* =========================================================
+        Estilos responsive para celular,
+        tablet y pantallas pequeñas mediante media queries.
+========================================================= */
+
+
+@use "variables" as *;
+@use "mixins" as *;
+
+@media (max-width: 1024px) {
+    header img { max-width: 120px; }
+    h1 { font-size: 2.5em; }
+    nav ul { flex-direction: column; gap: 10px; }
+    .personajes-grid, .games-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .carousel-track img { width: 200px; height: 120px; }
+}
+
+@media (max-width: 768px) {
+    header img { max-width: 100px; }
+    h1 { font-size: 2em; }
+    nav ul { flex-direction: column; gap: 8px; }
+    section { padding: 15px; width: 95%; }
+    .personajes-grid, .games-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+    .personajes-card img, .games-card img { max-height: 180px; }
+    .carousel-track img { width: 150px; height: 100px; }
+    .trailer-btn, .trailer-button { padding: 6px 10px; font-size: 0.9em; }
+}
+
